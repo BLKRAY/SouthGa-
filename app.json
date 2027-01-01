@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "SouthGa+",
+    "slug": "southga-plus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "southgaplus",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#05070C",
+    "splash": {
+      "backgroundColor": "#05070C"
+    },
+    "ios": {
+      "bundleIdentifier": "com.southga.plus",
+      "supportsTablet": true,
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.southga.plus",
+      "adaptiveIcon": {
+        "backgroundColor": "#05070C"
+      }
+    },
+    "plugins": ["expo-secure-store", "expo-notifications"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+project_id = "southgaplus"
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
+
+
+[functions.editorial-assistant]
+verify_jwt = true

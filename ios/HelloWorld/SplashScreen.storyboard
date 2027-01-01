@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24093.7" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="SG-SPLASH-VC">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24053.1"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <scene sceneID="SG-SPLASH-SCENE">
+            <objects>
+                <viewController id="SG-SPLASH-VC" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="SG-SPLASH-VIEW">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SG-SPLASH-ACCENT">
+                                <rect key="frame" x="178.5" y="324.5" width="36" height="3"/>
+                                <color key="backgroundColor" red="0.902" green="0.282" blue="0.314" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SG+" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SG-SPLASH-MARK">
+                                <rect key="frame" x="150" y="341" width="93" height="62"/>
+                                <fontDescription key="fontDescription" type="system" weight="heavy" pointSize="48"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SOUTHGA+" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SG-SPLASH-WORDMARK">
+                                <rect key="frame" x="126" y="419" width="141" height="30"/>
+                                <fontDescription key="fontDescription" type="system" weight="bold" pointSize="23"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="SOUTHEAST GEORGIA" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SG-SPLASH-REGION">
+                                <rect key="frame" x="135" y="458" width="123" height="18"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="10"/>
+                                <color key="textColor" red="0.604" green="0.647" blue="0.702" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="EVERY SCHOOL. EVERY SPORT. EVERY STORY." textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="SG-SPLASH-TAGLINE">
+                                <rect key="frame" x="60" y="500" width="273" height="18"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="9"/>
+                                <color key="textColor" red="0.784" green="0.816" blue="0.851" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="SG-SPLASH-SAFEAREA"/>
+                        <constraints>
+                            <constraint firstItem="SG-SPLASH-ACCENT" firstAttribute="centerX" secondItem="SG-SPLASH-VIEW" secondAttribute="centerX" id="SG-SPLASH-C1"/>
+                            <constraint firstItem="SG-SPLASH-ACCENT" firstAttribute="centerY" secondItem="SG-SPLASH-VIEW" secondAttribute="centerY" constant="-98" id="SG-SPLASH-C2"/>
+                            <constraint firstItem="SG-SPLASH-ACCENT" firstAttribute="width" constant="36" id="SG-SPLASH-C3"/>
+                            <constraint firstItem="SG-SPLASH-ACCENT" firstAttribute="height" constant="3" id="SG-SPLASH-C4"/>
+                            <constraint firstItem="SG-SPLASH-MARK" firstAttribute="centerX" secondItem="SG-SPLASH-VIEW" secondAttribute="centerX" id="SG-SPLASH-C5"/>
+                            <constraint firstItem="SG-SPLASH-MARK" firstAttribute="top" secondItem="SG-SPLASH-ACCENT" secondAttribute="bottom" constant="15" id="SG-SPLASH-C6"/>
+                            <constraint firstItem="SG-SPLASH-WORDMARK" firstAttribute="centerX" secondItem="SG-SPLASH-VIEW" secondAttribute="centerX" id="SG-SPLASH-C7"/>
+                            <constraint firstItem="SG-SPLASH-WORDMARK" firstAttribute="top" secondItem="SG-SPLASH-MARK" secondAttribute="bottom" constant="17" id="SG-SPLASH-C8"/>
+                            <constraint firstItem="SG-SPLASH-REGION" firstAttribute="centerX" secondItem="SG-SPLASH-VIEW" secondAttribute="centerX" id="SG-SPLASH-C9"/>
+                            <constraint firstItem="SG-SPLASH-REGION" firstAttribute="top" secondItem="SG-SPLASH-WORDMARK" secondAttribute="bottom" constant="7" id="SG-SPLASH-C10"/>
+                            <constraint firstItem="SG-SPLASH-TAGLINE" firstAttribute="centerX" secondItem="SG-SPLASH-VIEW" secondAttribute="centerX" id="SG-SPLASH-C11"/>
+                            <constraint firstItem="SG-SPLASH-TAGLINE" firstAttribute="top" secondItem="SG-SPLASH-REGION" secondAttribute="bottom" constant="24" id="SG-SPLASH-C12"/>
+                        </constraints>
+                        <color key="backgroundColor" red="0.031" green="0.043" blue="0.063" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    </view>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="SG-SPLASH-RESPONDER" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+        </scene>
+    </scenes>
+</document>
